@@ -17,4 +17,4 @@ Cyber Risk Analyst · GRC Analyst · Third-Party Risk Analyst · Information Sec
 - [Malware analysis write-up](link-here): static and dynamic analysis methodology
 
 ## 📫 Connect
-[LinkedIn](www.linkedin.com/in/praise-kamyal-512924247) · [Email](mailto:kamyalpraise@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/praise-kamyal-512924247/) · [Email](mailto:kamyalpraise@gmail.com)
